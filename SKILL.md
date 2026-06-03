@@ -1,5 +1,5 @@
 ---
-name: meeting-zhongyizhong
+name: zh2zh
 description: Use this skill when the user asks to解读、翻译、总结、分析会议、会议通稿、政策会议新闻、政府工作报告、政治局会议、中央全会、党代会、中央经济工作会议、地方两会、国常会、深改委、财经委等。It turns formal Chinese meeting language into plain Chinese signals, likely policy direction, affected groups, and practical attention points.
 ---
 
